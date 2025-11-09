@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Gradle wrapper - no ignores here to keep wrapper jar/properties in repo
+# (si modifica, asegúrese de no excluir gradle/wrapper/gradle-wrapper.jar ni gradle-wrapper.properties)
+
+# IDEs y editores (archivos locales)
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs y temporales
+*.log
+*.tmp
+*.swp
+*~
+
+# Archivos de compilación/artefactos
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos locales no compartibles
+local.properties
+*.keystore
